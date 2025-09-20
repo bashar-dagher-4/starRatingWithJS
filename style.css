@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+    height: 100vh;
+    background-image: linear-gradient(45deg , #ffd195 , #ffb2f3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    background-color: #fff;
+    padding: 30px 50px;
+    border-radius: 25px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, .4);
+}
+.container header{
+    text-transform: capitalize;
+    font-size: 22px;
+    font-weight: 500;
+    word-spacing: 2px;
+}
+.container .stars{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.container .stars i{
+    font-size: 25px;
+    color: #e6e6e6;
+    cursor: pointer;
+    transition: .2s ease;
+}
+.container .stars i.active{
+    color: #ff9c1a;
+}
